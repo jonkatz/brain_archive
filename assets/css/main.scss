@@ -28,3 +28,16 @@
   }
 }
 
+
+// Widen the reading column ~15% by shrinking the empty right gutter
+// (the theme reserves it for a TOC sidebar, which no pages use).
+// Padding % is relative to #main's width (M), so these calc()s
+// keep the text column exactly 1.15x the theme default at any width.
+.page {
+  @include breakpoint($large) {
+    padding-right: calc(260px - 15%);
+  }
+  @include breakpoint($x-large) {
+    padding-right: calc(390px - 15%);
+  }
+}

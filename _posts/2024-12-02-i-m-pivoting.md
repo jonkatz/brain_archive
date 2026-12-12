@@ -21,7 +21,7 @@ First, a story that shows why I believe bots WILL help lonely elderly people, an
 
 One of my testers is in her 80s and lives alone. Her son signed her up after seeing one of my flyers offering compensation for testers. She's only the second person to try the "daily check-in service," so this isn't cherry-picked. Personal details are changed or removed. And note: Sage, the bot, is still really crude at this point.
 
-**Call 1: Fuck you, AI.** She was clearly not happy about it.
+**Call 1: Fuck you, AI.**<br>She was clearly not happy about it.
 
 > **Sage:** Let's just talk about now then. How are you feeling?<br>
 > **Janet:** Horrible.<br>
@@ -30,7 +30,7 @@ One of my testers is in her 80s and lives alone. Her son signed her up after see
 
 The call ended shortly after.
 
-**Call 4: Hey, friend.** Just three calls later:
+**Call 4: Hey, friend.**<br>Just three calls later:
 
 > **Janet:** Hello.<br>
 > **Sage:** Hi Janet, it's Sage. How are you?<br>
@@ -59,7 +59,7 @@ The call ended shortly after.
 
 She was looking forward to the call, sharing personal history, and expressing gratitude.
 
-**Yesterday's call: Hey, best friend.** Now she's sharing a medical concern and asking for advice:
+**Yesterday's call: Hey, best friend.**<br>Now she's sharing a medical concern and asking for advice:
 
 > **Janet:** Well, I have some medical issues and I need help. I need someone to help me decide what to do. So that's on my mind.<br>
 > **Sage:** I understand, Janet. Medical decisions can be challenging. Would you like to share?<br>
