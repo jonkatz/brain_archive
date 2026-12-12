@@ -71,7 +71,7 @@ At times I’ve felt like I’ve been wandering in the desert, but I’m current
 - **Built new prototype:** at request of a Stanford lab (interviews potential research subject to determine if they quality).
 - **One test case:** Working with a medical researcher about using SageVoice to collect data throughout a study
 - **Interviews:** 4 “research coordinators”, 2 hospice workers
-- **Gifted:** My kid made me guitar picks using shrinky dinks, so I added them to the [Wikipedia page on guitar picks](https://en.wikipedia.org/wiki/Guitar_pick){:target="\_blank" rel="noopener noreferrer"} (search for “shrinky dinks” to see them).
+- **Gifted:** My kid made me guitar picks using shrinky dinks, so I added them to the [Wikipedia page on guitar picks](https://en.wikipedia.org/w/index.php?title=Guitar_pick&oldid=1318445743){:target="\_blank" rel="noopener noreferrer"} (search for “shrinky dinks” to see them).
 - **Grunt work:** The open source library I was using stopped being updated as the company supporting it imploded. Migrated to another!
 
 ## This week
