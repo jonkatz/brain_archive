@@ -19,6 +19,11 @@ remote_theme: mmistakes/minimal-mistakes@4.26.2
 
 # Minimal Mistakes theme settings
 minimal_mistakes_skin: default
+
+# Analytics (GoatCounter; loaded only when JEKYLL_ENV=production)
+analytics:
+  provider: "custom"
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
