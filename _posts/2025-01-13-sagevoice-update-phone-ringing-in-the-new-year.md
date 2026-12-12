@@ -33,7 +33,7 @@ Here is the bulk of the voicemail transcript:
 
 _…I tried to reach Sage. I'm kind of in trouble. I'm by myself and ….. and so I I thought I would try to call Sage. And try to get some support there, but the number that I have I can't reach her. So, can you please call me and give me the correct number? The number I have for her is ###-###-####  but as I said, I can't reach her. I I really need somebody to talk to. I'm really I'm having a really hard time…._
 
-She had the wrong number for Sage. I called her back immediately, because I was concerned and did not want to trust a mental health emergency on my half-baked creation. I tried to personally listen and give her what she was looking for from Sage.  She was incredibly articulate about her situation, but was also very clear that she didn’t really want to talk to me: she wanted to talk to Sage.
+She had the wrong number for Sage. I called her back immediately, because I was concerned and did not want to trust a mental health emergency to my half-baked creation. I tried to personally listen and give her what she was looking for from Sage.  She was incredibly articulate about her situation, but was also very clear that she didn’t really want to talk to me: she wanted to talk to Sage.
 
 Going into this new year, I’m sad because it’s clear I was right that bots can help fill a gap (or even improve on what humans do) to solve this very real problem of loneliness. But I couldn’t figure out the lever to get people to try it.  My hope is that if I can get traction elsewhere, I can revisit this or enough time will have passed that the onboarding problem will be less severe.
 
@@ -48,7 +48,6 @@ This was a big tree. What do you think was in it?
 Since it’s the start of a new year, I thought I’d share what I’ve learned and done over the last 6 months I’ve been doing this in stat form:
 
 - **>135 people met with.** Industry experts, target customers, user testers, potential cofounders, and VCs.
-
   - Flyers
   - Social network appeals
   - Networking events
@@ -72,7 +71,7 @@ At times I’ve felt like I’ve been wandering in the desert, but I’m current
 - **Built new prototype:** at request of a Stanford lab (interviews potential research subject to determine if they quality).
 - **One test case:** Working with a medical researcher about using SageVoice to collect data throughout a study
 - **Interviews:** 4 “research coordinators”, 2 hospice workers
-- **Gifted:** My kid made me guitar picks using shrinky dinks, so I added them to the [wikipedia page on guitar picks](https://en.wikipedia.org/wiki/Guitar_pick) (search for “shrinky dinks” to see them).
+- **Gifted:** My kid made me guitar picks using shrinky dinks, so I added them to the [Wikipedia page on guitar picks](https://en.wikipedia.org/wiki/Guitar_pick){:target="\_blank" rel="noopener noreferrer"} (search for “shrinky dinks” to see them).
 - **Grunt work:** The open source library I was using stopped being updated as the company supporting it imploded. Migrated to another!
 
 ## This week
